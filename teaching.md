@@ -5,6 +5,7 @@ permalink: /teaching/
 ---
 
 
+[Advanced applied Statistics at the BSc AIDAMS](https://lecueguillaume.github.io/Advanced-applied-statistics/#/slide-decks)
 
 [Polyads pdf](/assets/presentation.pdf)
 

@@ -3,6 +3,15 @@ layout: page
 title: Research
 permalink: /research/
 ---
+0. G. Lecué and Z. Shang
+[Sharp convergence rate of the estimation error of LASSO via the Feature Space Decomposition method](https://arxiv.org/abs/2610.30622)
+
+0. R. Adamczak, G. Lecué, Z. Shang and M. Strzelecka
+[Benign Overfitting Property of the Minimum ℓq -norm Interpolant Estimator in Regression Problem via Feature Space Decomposition](https://arxiv.org/abs/2610.24350)
+
+0. Z. Shang, T. Wakayama, G. Lecué and T. Suzuki
+[The Geometry of Statistical Feature Learning in Mean-Field Langevin Dynamics](https://arxiv.org/abs/2606.31429)
+
 0. L. Resende, G. Lecué, L. Wilner and P. Choné
 [Statistical Inference in Large Multi-way Networks](https://arxiv.org/abs/2512.02203)
 
